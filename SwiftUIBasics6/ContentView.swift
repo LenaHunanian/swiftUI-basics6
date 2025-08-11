@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State var groceries: [Product] = [
+    @State private var groceries: [Product] = [
         Product( name: "Bananas", isEnabled: true),
         Product( name: "Apples", isEnabled:false),
         Product( name: "Oranges", isEnabled: true),
